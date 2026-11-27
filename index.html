@@ -27,6 +27,30 @@
                 .subheading { font-size: 1.1rem; }
                 .social-icons .social-icon { width: 3rem; height: 3rem; font-size: 1.4rem; }
             }
+            /* Added from GitHub Copilot suggestion (390px phone fixes) */
+            @media (max-width: 575.98px) {
+                body { overflow-x: hidden; }
+                #sideNav { min-height: 56px; }
+                #sideNav .navbar-brand { max-width: calc(100% - 56px); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+                .navbar-toggler { width: 48px; height: 48px; padding: 0.5rem; }
+                #navbarResponsive .nav-link { min-height: 48px; display: flex; align-items: center; padding: 0.75rem 1rem; font-size: 1.05rem; }
+                .resume-section, section[id] { scroll-margin-top: 56px; }
+                .resume-section { min-height: auto; padding: 2.5rem 1.25rem !important; }
+                .resume-section-content { min-width: 0; }
+                h1, h1.h1 { font-size: 2.35rem; }
+                h2, h2.h2 { font-size: 2.15rem; line-height: 1.1; }
+                .subheading { line-height: 1.35; }
+                .social-icons { display: flex; gap: 0.75rem; }
+                .social-icons .social-icon { width: 48px; height: 48px; margin: 0; }
+                .project-card, .project-card p, .project-card h3, #contact, #contact li, .site-footer { min-width: 0; overflow-wrap: break-word; }
+                .project-card { padding: 0.75rem; }
+                .project-card h3 { font-size: 1.25rem; }
+                .skill-badge { max-width: 100%; }
+                /* Reviewed: inline-block only on contact links; on links inside sentences it broke the text flow */
+                #contact a { display: inline-block; min-height: 44px; padding: 0.65rem 0; line-height: 1.25; }
+                #education .d-flex { gap: 0.75rem; }
+                #education .flex-shrink-0 { flex-shrink: 1 !important; }
+            }
         </style>
     </head>
     <body id="page-top">
@@ -42,6 +66,7 @@
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#about">About</a></li>
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#skills">Skills</a></li>
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#interests">Interests</a></li>
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#education">Education</a></li>
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#contact">Contact</a></li>
                 </ul>
@@ -129,6 +154,25 @@
                 </div>
             </section>
             <hr class="m-0" />
+            <!-- Interests-->
+            <section class="resume-section" id="interests">
+                <div class="resume-section-content">
+                    <h2 class="mb-5">Interests</h2>
+                    <div class="project-card">
+                        <h3 class="mb-1">CTF Challenges</h3>
+                        <p class="mb-0">Practising problem-solving through capture-the-flag challenges in areas such as networking and security.</p>
+                    </div>
+                    <div class="project-card">
+                        <h3 class="mb-1">Linux</h3>
+                        <p class="mb-0">Learning Linux commands, system administration and practical tools in Ubuntu.</p>
+                    </div>
+                    <div class="project-card">
+                        <h3 class="mb-1">Cyber Safety Awareness</h3>
+                        <p class="mb-0">Promoting safer online habits, privacy awareness and understanding common cyber threats.</p>
+                    </div>
+                </div>
+            </section>
+            <hr class="m-0" />
             <!-- Education-->
             <section class="resume-section" id="education">
                 <div class="resume-section-content">
@@ -157,7 +201,7 @@
             </section>
             <footer class="site-footer">
                 Template: <a href="https://startbootstrap.com/theme/resume">Resume</a> by Start Bootstrap LLC, used under the MIT License (see LICENSE).
-                Customised by Amir Aman.
+                Customised by Amir Aman with help from GitHub Copilot.
             </footer>
         </div>
         <!-- Bootstrap core JS-->
