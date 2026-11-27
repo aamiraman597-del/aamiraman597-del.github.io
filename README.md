@@ -1,7 +1,7 @@
-# YOUR FULL NAME — Portfolio
+# Amir Aman — Portfolio
 
 Personal portfolio for CS-117 Applications of ICT (Assignment 2, Question 1), published with GitHub Pages at
-https://YOUR-GITHUB-USERNAME.github.io
+https://aamiraman597-del.github.io
 
 ## Credits
 
